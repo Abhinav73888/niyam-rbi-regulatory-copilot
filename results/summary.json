@@ -1,0 +1,57 @@
+{
+  "closed-book": {
+    "n_answerable": 80,
+    "n_unanswerable": 20,
+    "correctness": 0.225,
+    "faithfulness": 0.0,
+    "citation_accuracy": 0.0,
+    "numbers_exact": 0.11764705882352941,
+    "false_refusal": 0.1875,
+    "abstention": 0.35,
+    "median_seconds": 1.3603178755147383
+  },
+  "rag-base": {
+    "n_answerable": 154,
+    "n_unanswerable": 20,
+    "correctness": 0.7987012987012987,
+    "faithfulness": 0.8300653594771242,
+    "citation_accuracy": 0.8571428571428571,
+    "numbers_exact": 0.8620689655172413,
+    "false_refusal": 0.006493506493506494,
+    "abstention": 0.85,
+    "median_seconds": 2.7230228328844532
+  },
+  "rag-ft": {
+    "n_answerable": 154,
+    "n_unanswerable": 20,
+    "correctness": 0.8474025974025974,
+    "faithfulness": 0.9448275862068966,
+    "citation_accuracy": 0.8506493506493507,
+    "numbers_exact": 0.896551724137931,
+    "false_refusal": 0.05844155844155844,
+    "abstention": 1.0,
+    "median_seconds": 1.899884249898605
+  },
+  "rag-ft-4bit": {
+    "n_answerable": 154,
+    "n_unanswerable": 20,
+    "correctness": 0.8636363636363636,
+    "faithfulness": 0.9527027027027027,
+    "citation_accuracy": 0.8506493506493507,
+    "numbers_exact": 0.7586206896551724,
+    "false_refusal": 0.03896103896103896,
+    "abstention": 1.0,
+    "median_seconds": 1.026976729510352
+  },
+  "agent-ft": {
+    "n_answerable": 154,
+    "n_unanswerable": 20,
+    "correctness": 0.8474025974025974,
+    "faithfulness": 0.9448275862068966,
+    "citation_accuracy": 0.8506493506493507,
+    "numbers_exact": 0.896551724137931,
+    "false_refusal": 0.05844155844155844,
+    "abstention": 1.0,
+    "median_seconds": 3.4829563540406525
+  }
+}

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.DS_Store
+# downloaded RBI pages and processed corpus: rebuild with `python -m niyam.collect fetch` and `python -m niyam.parse`
+data/raw/
+data/processed/
+data/index/
+*.log
+*.pid
+# model weights (published on the Hugging Face Hub instead)
+models/
+web/node_modules/
+configs/lora.run.yaml

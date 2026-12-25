@@ -1,0 +1,78 @@
+{"question": "How should I allocate my monthly salary between savings, investments, and expenses?", "split": "test"}
+{"question": "How do stock brokers in India handle IPO subscription for retail investors?", "split": "train"}
+{"question": "What are the current regulations in the UK on crypto trading platforms for Indian investors?", "split": "train"}
+{"question": "How do I file an insurance claim with IRDAI-approved companies?", "split": "train"}
+{"question": "What is the latest TDS rate on interest income from fixed deposits?", "split": "test"}
+{"question": "What is the current GST rate for electronic goods in India?", "split": "train"}
+{"question": "How should I allocate my monthly income between savings, investments, and expenses for better financial stability?", "split": "train"}
+{"question": "What are the recent changes in UK financial regulations affecting foreign investments?", "split": "train"}
+{"question": "Are there any new changes in income tax slabs for the financial year 2024-25?", "split": "test"}
+{"question": "How is TDS calculated on interest income from fixed deposits under current tax rules?", "split": "train"}
+{"question": "What is the GST rate applicable on online education platforms?", "split": "train"}
+{"question": "What is the current NPS interest rate for Tier 1 and Tier 2 accounts?", "split": "train"}
+{"question": "What are the current income tax slabs for individuals in India?", "split": "test"}
+{"question": "What is the minimum premium required for a health insurance policy under IRDAI regulations?", "split": "train"}
+{"question": "What is the current price of Bitcoin in USD?", "split": "train"}
+{"question": "What is the current price of a product from a private company called 'SmartTech Solutions'?", "split": "train"}
+{"question": "What is the interest rate for a 10-year fixed deposit in SBI today?", "split": "test"}
+{"question": "How is TDS calculated on salary income for the current tax year?", "split": "train"}
+{"question": "What is the current interest rate for the Employee Provident Fund (EPF) in 2024?", "split": "train"}
+{"question": "What is the latest product price of a named private company 'TechNova' today?", "split": "train"}
+{"question": "What are the tax implications of investing in a mutual fund through a Systematic Investment Plan (SIP)?", "split": "test"}
+{"question": "What are the recent changes in UK financial regulations affecting foreign investors?", "split": "train"}
+{"question": "Can I transfer my EPF balance to a new employer's account?", "split": "train"}
+{"question": "What is the GST rate on digital services like online tutoring?", "split": "train"}
+{"question": "How do stock brokers in India handle the settlement of shares after an IPO?", "split": "test"}
+{"question": "How does IRDAI handle premium refunds for lapsed insurance policies?", "split": "train"}
+{"question": "How does SEBI regulate the pricing of IPOs for small and mid-cap companies?", "split": "train"}
+{"question": "What are the latest income tax slabs for the financial year 2024-25?", "split": "train"}
+{"question": "What is the current price of a product from Flipkart as of today?", "split": "test"}
+{"question": "What is the current GST rate for e-commerce services in India?", "split": "train"}
+{"question": "What are the GST rates applicable for e-commerce transactions in India?", "split": "train"}
+{"question": "How does IRDAI regulate insurance claims for critical illness policies?", "split": "train"}
+{"question": "What is the current GST rate applicable on electronic goods in India?", "split": "test"}
+{"question": "What is the latest interest rate for a 5-year fixed deposit from HDFC Bank today?", "split": "train"}
+{"question": "How should I allocate my investments between equity and debt for a 5-year horizon?", "split": "train"}
+{"question": "How can I optimize my personal finance for retirement planning with NPS and PPF?", "split": "train"}
+{"question": "What is the latest TDS rate for salary income in 2024?", "split": "test"}
+{"question": "Can I transfer my EPF balance to a private company's NPS account?", "split": "train"}
+{"question": "What is the current price of Bitcoin in USD as per cryptocurrency exchanges?", "split": "train"}
+{"question": "What is the interest rate for the PPF scheme for the financial year 2024-25?", "split": "train"}
+{"question": "How can I check my EPF contribution status for the last 12 months?", "split": "test"}
+{"question": "How is TDS calculated on interest income from fixed deposits?", "split": "train"}
+{"question": "How do I file an insurance claim with IRDAI if the policy is lapsed?", "split": "train"}
+{"question": "What is the TDS rate applicable on interest income from fixed deposits for FY 2023-24?", "split": "train"}
+{"question": "What is the interest rate for SBI\u2019s PPF scheme for this financial year?", "split": "test"}
+{"question": "How can I optimize my personal finance for retirement planning in India?", "split": "train"}
+{"question": "Can I transfer my EPF balance to a new employer's account if they are not registered with the EPFO?", "split": "train"}
+{"question": "What are the recent changes in US SEC regulations affecting foreign stock investments?", "split": "train"}
+{"question": "What are the recent changes to the EPF contribution rules for employees in 2024?", "split": "test"}
+{"question": "What is the latest PPF interest rate for the year 2024?", "split": "train"}
+{"question": "What are the US SEC regulations for cryptocurrency exchanges?", "split": "train"}
+{"question": "What is the interest rate for EPF deposits for the current financial year?", "split": "train"}
+{"question": "How can I check the status of my insurance policy with IRDAI?", "split": "test"}
+{"question": "What are the recent changes in UK regulations affecting foreign investment in India?", "split": "train"}
+{"question": "What is the process for claiming insurance benefits under IRDAI rules for health policies?", "split": "train"}
+{"question": "What is the interest rate on SBI's fixed deposit for senior citizens today?", "split": "train"}
+{"question": "What are the current SEBI rules for stock brokers regarding client communication?", "split": "test"}
+{"question": "What are the latest changes in GST rates for e-commerce transactions?", "split": "train"}
+{"question": "How can I claim tax deductions under Section 80C for my NPS contributions?", "split": "train"}
+{"question": "What is the current price of Bitcoin in USD and INR?", "split": "train"}
+{"question": "What is the current price of Bitcoin in USD as per exchanges in India?", "split": "test"}
+{"question": "How does SEBI regulate stock brokers' fees for IPO subscriptions?", "split": "train"}
+{"question": "What is the current price of the Xiaomi Mi 13 phone in India?", "split": "train"}
+{"question": "How does IRDAI handle insurance claims for health policies with pre-existing conditions?", "split": "train"}
+{"question": "What are the current GST rates for electronic goods and services?", "split": "test"}
+{"question": "What are the rules for investing in the National Pension System (NPS) for salaried employees?", "split": "train"}
+{"question": "What is the latest update on NPS Tier 1 and Tier 2 contribution limits?", "split": "train"}
+{"question": "What is the current share price of Reliance Industries Limited on the NSE?", "split": "train"}
+{"question": "What are the recent changes in the UK's financial regulations for fintech firms?", "split": "test"}
+{"question": "What are the tax implications of selling a stock at a loss under SEBI rules?", "split": "train"}
+{"question": "What is the current interest rate for EPF contributions for the month of April 2025?", "split": "train"}
+{"question": "What is the current price of Bitcoin in USD and how is it regulated in India?", "split": "train"}
+{"question": "How does SEBI regulate stock brokers' commission rates for IPO subscriptions?", "split": "test"}
+{"question": "What are the recent changes in GST rates for e-commerce services?", "split": "train"}
+{"question": "What is the current interest rate for a 10-year fixed deposit in SBI as of today?", "split": "train"}
+{"question": "What is the current interest rate for PPF deposits for the fiscal year 2024-25?", "split": "train"}
+{"question": "What is the current price of Bitcoin in USD as of today?", "split": "test"}
+{"question": "What are the current rules for filing ITR for salaried employees in India?", "split": "train"}

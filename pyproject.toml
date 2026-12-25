@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "niyam"
+version = "0.1.0"
+description = "Niyam: a fine-tuned, evaluated, agentic RAG copilot for RBI Master Directions"
+requires-python = ">=3.10"
+dependencies = [
+    "mlx-lm>=0.30", "langgraph>=1.0", "langchain-core>=1.0", "langchain-ollama>=1.0",
+    "sentence-transformers>=3", "rank_bm25>=0.2", "beautifulsoup4", "lxml", "requests", "numpy", "pydantic>=2", "tqdm",
+]
+
+[project.optional-dependencies]
+app = ["gradio>=5"]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+include = ["niyam*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

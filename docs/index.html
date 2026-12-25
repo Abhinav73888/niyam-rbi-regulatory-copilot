@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Niyam: cited answers on RBI Master Directions, in your browser</title>
+<style>
+  :root { --bg:#f6f7f4; --panel:#fff; --ink:#1d2321; --muted:#5f6b66; --line:#d9dfdb; --accent:#0f6b4f; --soft:#e8f3ee; --warn:#8a5a00; --err:#b3261e; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0f1311; --panel:#171c1a; --ink:#e7eeea; --muted:#94a19b; --line:#29312d; --accent:#5ccaa0; --soft:#16241e; --warn:#f2c46d; --err:#ff8a80; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15.5px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  main { max-width: 980px; margin: 0 auto; padding: 26px 18px 48px; }
+  h1 { font-size: 1.65rem; margin: 0 0 2px; } .sub { color: var(--muted); margin: 0 0 14px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 14px; }
+  .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  button { font: inherit; padding: 7px 13px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+  button:disabled { opacity: .5; cursor: default; }
+  progress { width: 240px; height: 8px; accent-color: var(--accent); }
+  #status { color: var(--muted); font-size: .92rem; }
+  textarea { width: 100%; font: inherit; padding: 9px 11px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); resize: vertical; min-height: 48px; }
+  .examples button { font-size: .85rem; padding: 4px 9px; margin: 3px 4px 3px 0; }
+  .answer { white-space: pre-wrap; font-size: 1.02rem; }
+  .src { margin-top: 10px; font-size: .9rem; }
+  .src div { padding: 4px 0; border-top: 1px solid var(--line); }
+  .src a { color: var(--accent); }
+  details { margin-top: 10px; font-size: .88rem; color: var(--muted); }
+  .trace li { margin: 2px 0; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+  .kpi { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; } .kpi b { font-size: 1.35rem; display: block; } .kpi span { color: var(--muted); font-size: .86rem; }
+  .warn { color: var(--warn); } .error { color: var(--err); } a { color: var(--accent); }
+  .note { color: var(--muted); font-size: .88rem; }
+  .gpu { display:none; background:#fff4e5; color:#6b4100; border:1px solid #f2c98a; border-radius:8px; padding:10px 12px; margin-bottom:12px; }
+  @media (prefers-color-scheme: dark) { .gpu { background:#2e2310; color:#f5d7a1; border-color:#5c4718; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Niyam</h1>
+  <p class="sub">Ask about RBI Master Directions (KYC, cards, digital payments, CRR/SLR, NPAs, fraud, outsourcing…) and get
+  an answer that cites the exact paragraph. A Qwen3-1.7B model <b>fine-tuned with LoRA</b> runs on your GPU (WebGPU, transformers.js); search runs
+  in the page. No server, no API key, nothing leaves your computer.
+  <a href="https://github.com/Abhinav73888/niyam-rbi-regulatory-copilot">Code, data pipeline and evaluation</a></p>
+
+  <div id="gpu" class="gpu">This browser has no WebGPU, so the model cannot run here (use desktop Chrome or Edge). You will still
+  see the paragraphs that answer your question.</div>
+
+  <div class="card row">
+    <button id="load" class="primary">Load the model (≈1.4 GB, cached after the first time)</button>
+    <progress id="bar" max="1" value="0" hidden></progress>
+    <span id="status">Search index loading…</span>
+  </div>
+
+  <div class="card">
+    <textarea id="q" placeholder="e.g. Within how many days must a bank credit back the amount for an unauthorised electronic transaction?"></textarea>
+    <div class="examples" id="ex"></div>
+    <div class="row" style="margin-top:8px"><button id="ask" class="primary" disabled>Ask</button><span class="note" id="meta"></span></div>
+  </div>
+
+  <div class="card" id="out" hidden>
+    <div class="answer" id="answer"></div>
+    <div class="src" id="sources"></div>
+    <details><summary>How this answer was produced</summary><ol class="trace" id="trace"></ol>
+      <div id="allp"></div></details>
+  </div>
+
+  <div class="card">
+    <b>Evaluation on 160 questions from directions held out of training</b>
+    <div class="kpis" id="kpis" style="margin-top:8px"></div>
+    <p class="note">The model runs here in 4-bit (q4f16, ONNX); the evaluation used the MLX bf16 and 4-bit builds of the same weights. Methodology, ablations and caveats are in the
+    <a href="https://github.com/Abhinav73888/niyam-rbi-regulatory-copilot#evaluation">README</a>. Not legal advice; always check the linked RBI text.</p>
+  </div>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
