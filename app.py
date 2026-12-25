@@ -13,7 +13,7 @@ from niyam.llm import Student
 
 EXAMPLES = [
     "Within how many days must a bank reverse an unauthorised electronic debit reported by the customer?",
-    "Can a bank issue a credit card without the customer's explicit consent?",
+    "Can a card-issuer offer unsolicited loans to credit cardholders?",
     "How often must banks carry out periodic updation of KYC for high-risk customers?",
     "What minimum CRR must a scheduled bank maintain on each day of the fortnight?",
     "What is the lock-in period for an ELSS mutual fund?",
